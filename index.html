@@ -1,10 +1,13 @@
 <!DOCTYPE html>
 <html lang="ko">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>인플레이어 | 대구권 대학교 연합 게임개발 동아리</title>
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&family=Space+Grotesk:wght@400;500;700&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
         :root {
@@ -51,7 +54,7 @@
             z-index: 1000;
             background: rgba(10, 10, 15, 0.8);
             backdrop-filter: blur(20px);
-            border-bottom: 1px solid rgba(255,255,255,0.05);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
         }
 
         .logo {
@@ -100,7 +103,7 @@
             left: 0;
             width: 100%;
             height: 100%;
-            background: 
+            background:
                 radial-gradient(ellipse at 20% 20%, rgba(108, 92, 231, 0.15) 0%, transparent 50%),
                 radial-gradient(ellipse at 80% 80%, rgba(0, 206, 201, 0.1) 0%, transparent 50%),
                 radial-gradient(ellipse at 50% 50%, rgba(253, 121, 168, 0.05) 0%, transparent 50%);
@@ -113,9 +116,9 @@
             left: 0;
             width: 100%;
             height: 100%;
-            background-image: 
-                linear-gradient(rgba(255,255,255,0.02) 1px, transparent 1px),
-                linear-gradient(90deg, rgba(255,255,255,0.02) 1px, transparent 1px);
+            background-image:
+                linear-gradient(rgba(255, 255, 255, 0.02) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
             background-size: 60px 60px;
             pointer-events: none;
         }
@@ -198,18 +201,18 @@
         }
 
         .btn-secondary {
-            background: rgba(255,255,255,0.05);
+            background: rgba(255, 255, 255, 0.05);
             color: var(--white);
-            border: 1px solid rgba(255,255,255,0.1);
+            border: 1px solid rgba(255, 255, 255, 0.1);
         }
 
         .btn-secondary:hover {
-            background: rgba(255,255,255,0.1);
+            background: rgba(255, 255, 255, 0.1);
             transform: translateY(-3px);
         }
 
         .btn-disabled {
-            background: rgba(255,255,255,0.05);
+            background: rgba(255, 255, 255, 0.05);
             color: var(--gray);
             cursor: not-allowed;
             position: relative;
@@ -274,8 +277,8 @@
         }
 
         .stat-card {
-            background: rgba(255,255,255,0.03);
-            border: 1px solid rgba(255,255,255,0.05);
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.05);
             border-radius: 20px;
             padding: 30px;
             text-align: center;
@@ -313,8 +316,8 @@
         }
 
         .activity-card {
-            background: rgba(255,255,255,0.02);
-            border: 1px solid rgba(255,255,255,0.05);
+            background: rgba(255, 255, 255, 0.02);
+            border: 1px solid rgba(255, 255, 255, 0.05);
             border-radius: 24px;
             padding: 40px 30px;
             text-align: center;
@@ -401,7 +404,7 @@
         .gallery-slide {
             flex: 0 0 400px;
             height: 280px;
-            background: rgba(255,255,255,0.05);
+            background: rgba(255, 255, 255, 0.05);
             border-radius: 20px;
             scroll-snap-align: start;
             position: relative;
@@ -409,7 +412,7 @@
             display: flex;
             align-items: center;
             justify-content: center;
-            border: 2px dashed rgba(255,255,255,0.1);
+            border: 2px dashed rgba(255, 255, 255, 0.1);
             transition: all 0.3s;
             cursor: pointer;
         }
@@ -451,8 +454,8 @@
             width: 50px;
             height: 50px;
             border-radius: 50%;
-            background: rgba(255,255,255,0.05);
-            border: 1px solid rgba(255,255,255,0.1);
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
             color: var(--white);
             font-size: 1.2rem;
             cursor: pointer;
@@ -488,21 +491,19 @@
         .project-mockup {
             width: 100%;
             aspect-ratio: 4/3;
-            background: linear-gradient(180deg, 
-                #0d1b2a 0%, 
-                #1b263b 30%, 
-                #415a77 60%,
-                #778da9 80%,
-                #e0e1dd 100%
-            );
+            background: linear-gradient(180deg,
+                    #0d1b2a 0%,
+                    #1b263b 30%,
+                    #415a77 60%,
+                    #778da9 80%,
+                    #e0e1dd 100%);
             border-radius: 20px;
-            box-shadow: 0 30px 80px rgba(0,0,0,0.4);
+            box-shadow: 0 30px 80px rgba(0, 0, 0, 0.4);
             position: relative;
             overflow: hidden;
         }
 
         .project-mockup::after {
-            content: '내면의 섬';
             position: absolute;
             top: 50%;
             left: 50%;
@@ -510,8 +511,8 @@
             font-family: 'Noto Sans KR', serif;
             font-size: 2rem;
             font-weight: 700;
-            color: rgba(255,255,255,0.9);
-            text-shadow: 0 2px 20px rgba(0,0,0,0.3);
+            color: rgba(255, 255, 255, 0.9);
+            text-shadow: 0 2px 20px rgba(0, 0, 0, 0.3);
         }
 
         .project-badge {
@@ -571,7 +572,7 @@
 
         .project-slide .slide-placeholder {
             text-align: center;
-            color: rgba(255,255,255,0.5);
+            color: rgba(255, 255, 255, 0.5);
         }
 
         .project-slide .slide-placeholder i {
@@ -582,7 +583,7 @@
 
         .project-slide .slide-placeholder p {
             font-size: 1rem;
-            color: rgba(255,255,255,0.4);
+            color: rgba(255, 255, 255, 0.4);
         }
 
         .project-slider-nav {
@@ -597,8 +598,8 @@
             width: 40px;
             height: 40px;
             border-radius: 50%;
-            background: rgba(255,255,255,0.05);
-            border: 1px solid rgba(255,255,255,0.1);
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
             color: var(--white);
             font-size: 0.9rem;
             cursor: pointer;
@@ -622,13 +623,13 @@
             width: 10px;
             height: 10px;
             border-radius: 50%;
-            background: rgba(255,255,255,0.2);
+            background: rgba(255, 255, 255, 0.2);
             cursor: pointer;
             transition: all 0.3s;
         }
 
         .project-dot:hover {
-            background: rgba(255,255,255,0.4);
+            background: rgba(255, 255, 255, 0.4);
         }
 
         .project-dot.active {
@@ -705,8 +706,8 @@
             width: 60px;
             height: 60px;
             border-radius: 16px;
-            background: rgba(255,255,255,0.05);
-            border: 1px solid rgba(255,255,255,0.1);
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
             display: flex;
             align-items: center;
             justify-content: center;
@@ -726,7 +727,7 @@
         footer {
             padding: 40px 5%;
             text-align: center;
-            border-top: 1px solid rgba(255,255,255,0.05);
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
         }
 
         footer p {
@@ -813,8 +814,15 @@
         }
 
         @keyframes pulse {
-            0%, 100% { box-shadow: 0 0 0 0 rgba(0, 206, 201, 0.3); }
-            50% { box-shadow: 0 0 20px 5px rgba(0, 206, 201, 0.2); }
+
+            0%,
+            100% {
+                box-shadow: 0 0 0 0 rgba(0, 206, 201, 0.3);
+            }
+
+            50% {
+                box-shadow: 0 0 20px 5px rgba(0, 206, 201, 0.2);
+            }
         }
 
         .event-grid {
@@ -825,8 +833,8 @@
         }
 
         .event-card {
-            background: rgba(255,255,255,0.03);
-            border: 1px solid rgba(255,255,255,0.06);
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.06);
             border-radius: 24px;
             padding: 40px 30px;
             transition: all 0.4s;
@@ -834,8 +842,8 @@
 
         .event-card:hover {
             transform: translateY(-8px);
-            background: rgba(255,255,255,0.05);
-            border-color: rgba(255,255,255,0.1);
+            background: rgba(255, 255, 255, 0.05);
+            border-color: rgba(255, 255, 255, 0.1);
         }
 
         .event-card.highlight {
@@ -870,9 +878,9 @@
             align-items: center;
             margin-top: 80px;
             padding: 60px;
-            background: rgba(255,255,255,0.02);
+            background: rgba(255, 255, 255, 0.02);
             border-radius: 32px;
-            border: 1px solid rgba(255,255,255,0.05);
+            border: 1px solid rgba(255, 255, 255, 0.05);
         }
 
         .showcase-visual {
@@ -896,8 +904,8 @@
             flex-direction: column;
             align-items: center;
             justify-content: center;
-            box-shadow: 0 20px 60px rgba(0,0,0,0.4);
-            border: 1px solid rgba(255,255,255,0.1);
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+            border: 1px solid rgba(255, 255, 255, 0.1);
             transition: all 0.4s;
         }
 
@@ -985,8 +993,8 @@
         }
 
         .participant-card {
-            background: rgba(255,255,255,0.03);
-            border: 1px solid rgba(255,255,255,0.06);
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.06);
             border-radius: 20px;
             padding: 30px;
             transition: all 0.3s;
@@ -1003,7 +1011,7 @@
             gap: 16px;
             margin-bottom: 20px;
             padding-bottom: 20px;
-            border-bottom: 1px solid rgba(255,255,255,0.06);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.06);
         }
 
         .profile-avatar {
@@ -1068,8 +1076,8 @@
             width: 100%;
             max-width: 900px;
             aspect-ratio: 3/2;
-            background: rgba(255,255,255,0.03);
-            border: 2px dashed rgba(255,255,255,0.1);
+            background: rgba(255, 255, 255, 0.03);
+            border: 2px dashed rgba(255, 255, 255, 0.1);
             border-radius: 24px;
             overflow: hidden;
             transition: all 0.3s;
@@ -1118,6 +1126,7 @@
         }
 
         @media (max-width: 768px) {
+
             /* 네비게이션 */
             nav {
                 padding: 15px 5%;
@@ -1715,6 +1724,7 @@
         }
     </style>
 </head>
+
 <body>
     <!-- 네비게이션 -->
     <nav>
@@ -1763,7 +1773,7 @@
                     기획자, 아티스트, 개발자가 한 팀이 되어 실제로 플레이 가능한 게임을 만들어냅니다.
                     단순히 기술을 배우는 것을 넘어, 게임이라는 매체를 통해 우리가 전하고 싶은 이야기를 담아냅니다.
                     <br><br>
-                    2024년부터 시작된 인플레이어는 매 학기 새로운 프로젝트에 도전하며,
+                    2025년부터 시작된 인플레이어는 매 학기 새로운 프로젝트에 도전하며,
                     게임잼, 스터디, 스프린트 개발 등 다양한 활동을 통해 성장하고 있습니다.
                 </p>
             </div>
@@ -1781,7 +1791,7 @@
                     <div class="stat-label">완성 프로젝트</div>
                 </div>
                 <div class="stat-card">
-                    <div class="stat-number">2024</div>
+                    <div class="stat-number">2025</div>
                     <div class="stat-label">설립년도</div>
                 </div>
             </div>
@@ -1895,34 +1905,22 @@
                     <div class="project-slides" id="projectSlides">
                         <div class="project-slide active">
                             <div class="project-mockup">
-                                <div class="slide-placeholder">
-                                    <i class="fas fa-image"></i>
-                                    <p>대표 이미지 1</p>
-                                </div>
+                                <img src="/inplay_poster_1.png" alt="게임 스크린샷">
                             </div>
                         </div>
                         <div class="project-slide">
                             <div class="project-mockup">
-                                <div class="slide-placeholder">
-                                    <i class="fas fa-image"></i>
-                                    <p>대표 이미지 2</p>
-                                </div>
+                                <img src="/inplay_poster_2.png" alt="게임 스크린샷">
                             </div>
                         </div>
                         <div class="project-slide">
                             <div class="project-mockup">
-                                <div class="slide-placeholder">
-                                    <i class="fas fa-image"></i>
-                                    <p>대표 이미지 3</p>
-                                </div>
+                                <img src="/inplay_poster_3.png" alt="게임 스크린샷">
                             </div>
                         </div>
                         <div class="project-slide">
                             <div class="project-mockup">
-                                <div class="slide-placeholder">
-                                    <i class="fas fa-image"></i>
-                                    <p>대표 이미지 4</p>
-                                </div>
+                                <img src="/inplay_poster_4.png" alt="게임 스크린샷">
                             </div>
                         </div>
                     </div>
@@ -2049,14 +2047,10 @@
             <div class="sample-section">
                 <h3>탐험 키트 샘플</h3>
                 <p class="sample-desc">실제 탐험 키트의 일부를 미리 만나보세요</p>
-                
+
                 <div class="sample-image-container">
                     <div class="sample-image-box">
-                        <div class="sample-placeholder">
-                            <i class="fas fa-image"></i>
-                            <p>탐험 키트 이미지</p>
-                            <span>권장 사이즈: 1200 x 800px</span>
-                        </div>
+                        <img src="/sample_1.png" alt="샘플 사진">
                     </div>
                 </div>
             </div>
@@ -2068,11 +2062,7 @@
 
                 <div class="sample-image-container">
                     <div class="sample-image-box">
-                        <div class="sample-placeholder">
-                            <i class="fas fa-id-card"></i>
-                            <p>프로필 카드 이미지</p>
-                            <span>권장 사이즈: 1200 x 800px</span>
-                        </div>
+                        <img src="/sample_2.png" alt="샘플2">
                     </div>
                 </div>
             </div>
@@ -2167,7 +2157,7 @@
         function updateProjectSlider() {
             const slides = document.querySelectorAll('.project-slide');
             const dots = document.querySelectorAll('.project-dot');
-            
+
             slides.forEach((slide, index) => {
                 slide.classList.remove('active');
                 if (index === currentProjectSlide) {
@@ -2208,4 +2198,5 @@
         });
     </script>
 </body>
+
 </html>
